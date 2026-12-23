@@ -1,0 +1,16 @@
+{
+  "name": "Brabo Burguer — Demonstração",
+  "short_name": "Brabo",
+  "description": "Demonstração de pedidos do Brabo Burguer em Ariquemes. Pedidos e pagamentos simulados.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#181512",
+  "theme_color": "#181512",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

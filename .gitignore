@@ -1,0 +1,11 @@
+node_modules
+dist
+*.log
+
+# Material de trabalho que não vai para o repositório público:
+# originais das fotos, documentos do projeto, referências visuais e configuração local.
+/Assets/
+/Siga os documentos/
+/Referencias vizuais/
+/.claude/
+/CLAUDE.md

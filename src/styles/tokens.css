@@ -1,0 +1,51 @@
+/* Tokens do Design System Brabo Burguer v1.0 (paleta proposta, não oficial da marca). */
+:root {
+  color-scheme: light;
+  --brabo-charcoal: #181512;
+  --brabo-charcoal-2: #24201b;
+  --brabo-gold: #E3BF7C;
+  --brabo-ivory: #F5EFE3;
+  --brabo-wood: #6C3924;
+  --text: #211C18;
+  --text-secondary: #625448;
+  --text-muted: #756655;
+  --gold-text: #80521E;
+  --surface: #FBF7EF;
+  --surface-soft: #EDE1CB;
+  --surface-selected: #F1E2C7;
+  --border: #D9CBB7;
+  --border-strong: #B69D7B;
+  --error: #A5362B;
+  --success: #426B47;
+  --white: #FFFFFF;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 16px;
+  --shadow-soft: 0 2px 8px rgba(33, 28, 24, .06);
+  --shadow-bar: 0 -4px 16px rgba(24, 21, 18, .18);
+  --gutter: 16px;
+  --header-h: 60px;
+  --tabbar-h: 64px;
+  --actionbar-h: 76px;
+  --transition: 180ms ease;
+  --font-body: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  --font-display: "Arial Narrow", "Roboto Condensed", system-ui, sans-serif;
+
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --width-wide: 1000px;
+  --width-narrow: 680px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --transition: 0ms linear; }
+}
