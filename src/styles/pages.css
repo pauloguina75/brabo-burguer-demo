@@ -333,6 +333,14 @@
 .ts-speed path { animation: ts-speed .6s linear infinite; }
 .ts-speed path:nth-child(2) { animation-delay: .2s; }
 .ts-speed path:nth-child(3) { animation-delay: .4s; }
+.ts-rider { transform-box: fill-box; transform-origin: 20% 100%; animation: ts-lean .7s ease-in-out infinite alternate; }
+.ts-dbag { transform-box: fill-box; transform-origin: 80% 100%; animation: ts-lean .35s ease-in-out infinite alternate-reverse; }
+.ts-puff circle { transform-box: fill-box; transform-origin: center; opacity: 0; animation: ts-puff .9s ease-out infinite; }
+.ts-puff circle:nth-child(2) { animation-delay: .45s; }
+.ts-light { animation: ts-glow 1.2s ease-in-out infinite alternate; }
+@keyframes ts-lean { to { transform: rotate(-2deg) translateY(-1px); } }
+@keyframes ts-puff { 0% { opacity: .7; transform: translateX(0) scale(.6); } 100% { opacity: 0; transform: translateX(-14px) scale(1.5); } }
+@keyframes ts-glow { from { opacity: .7; } to { opacity: 1; } }
 .ts-bag { animation: ts-rise 600ms cubic-bezier(.3, 1.4, .5, 1) both; }
 .ts-bell { transform-box: fill-box; transform-origin: 50% 0; animation: ts-ring 1.4s 500ms ease-in-out infinite; }
 .ts-confetti { transform-box: fill-box; transform-origin: center; animation: ts-confetti 1.8s ease-in infinite; }

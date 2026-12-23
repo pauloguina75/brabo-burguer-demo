@@ -46,23 +46,63 @@ function GrillScene() {
   );
 }
 
+/** Cores da Levai (bag e detalhes do motoboy). */
+const LEVAI = { blue: '#0866F5', blueDark: '#0B3EA8', navy: '#071A46', green: '#3DD10F' };
+
+function Wheel({ cx }) {
+  return (
+    <g className="ts-wheel">
+      <circle cx={cx} cy="96" r="11" fill="#181512" stroke="#8A8178" strokeWidth="3" />
+      <path d={`M${cx} 87v18M${cx - 9} 96h18`} stroke="#8A8178" strokeWidth="1.6" />
+      <circle cx={cx} cy="96" r="3" fill="#C9D6EE" />
+    </g>
+  );
+}
+
 function OnTheWayScene() {
   return (
-    <svg className="ts-svg ts-way" viewBox="0 0 160 120" aria-hidden="true" focusable="false">
+    <svg className="ts-svg ts-way ts-courier" viewBox="0 0 160 120" aria-hidden="true" focusable="false">
       <g className="ts-speed" stroke="rgba(245,239,227,.5)" strokeWidth="3" strokeLinecap="round">
-        <path d="M14 52h22" /><path d="M8 66h26" /><path d="M18 80h16" />
+        <path d="M4 50h12" /><path d="M0 64h14" /><path d="M6 78h10" />
+      </g>
+      <g className="ts-puff" fill="rgba(245,239,227,.55)">
+        <circle cx="22" cy="95" r="3" /><circle cx="18" cy="92" r="4" />
       </g>
       <g className="ts-moto">
-        <rect x="88" y="40" width="26" height="22" rx="4" fill="#E3BF7C" />
-        <path d="M94 48h14" stroke="#80521E" strokeWidth="3" strokeLinecap="round" />
-        <circle cx="74" cy="38" r="8" fill="#F5EFE3" />
-        <path d="M70 46l-6 20h22l6-12" fill="#6C3924" />
-        <path d="M48 82h70l-8-16H62z" fill="#B23A2B" />
-        <path d="M110 66l10-16h8" fill="none" stroke="#F5EFE3" strokeWidth="4" strokeLinecap="round" />
-        <g className="ts-wheel"><circle cx="54" cy="88" r="12" fill="#211C18" stroke="#8A8178" strokeWidth="3" /><path d="M54 78v20M44 88h20" stroke="#8A8178" strokeWidth="2" /></g>
-        <g className="ts-wheel ts-wheel-2"><circle cx="118" cy="88" r="12" fill="#211C18" stroke="#8A8178" strokeWidth="3" /><path d="M118 78v20M108 88h20" stroke="#8A8178" strokeWidth="2" /></g>
+        {/* Bag de entrega */}
+        <g className="ts-dbag">
+          <rect x="20" y="38" width="36" height="32" rx="4" fill={LEVAI.blue} />
+          <rect x="20" y="38" width="36" height="7" rx="3" fill={LEVAI.blueDark} />
+          <rect x="20" y="58" width="36" height="4" fill={LEVAI.green} />
+          <circle cx="38" cy="51" r="5.5" fill={LEVAI.green} />
+          <path d="M36.4 48.4l3 2.6-3 2.6" fill="none" stroke="#fff" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+        </g>
+        {/* Scooter */}
+        <path d="M28 88c0-12 8-18 20-18h30c6 0 8 6 8 12v6z" fill="#E6ECF5" />
+        <rect x="52" y="64" width="24" height="6" rx="3" fill="#181512" />
+        <rect x="84" y="82" width="26" height="6" rx="2" fill="#E6ECF5" />
+        <path d="M104 88l6-28h6l-4 28z" fill={LEVAI.blue} />
+        <path d="M114 60l8 36" stroke="#8A8178" strokeWidth="3" strokeLinecap="round" />
+        <path d="M113 60v-8" stroke="#8A8178" strokeWidth="3" strokeLinecap="round" />
+        <path d="M108 52l10-2" stroke="#181512" strokeWidth="4" strokeLinecap="round" />
+        <circle className="ts-light" cx="119" cy="64" r="3.5" fill="#FFE7A0" />
+        <path d="M111 86a11 11 0 0 1 22 0" fill="none" stroke={LEVAI.blue} strokeWidth="3.5" strokeLinecap="round" />
+        <Wheel cx={46} />
+        <Wheel cx={122} />
+        {/* Motoboy */}
+        <g className="ts-rider">
+          <path d="M64 68l24 4 6 12" fill="none" stroke={LEVAI.navy} strokeWidth="7" strokeLinecap="round" strokeLinejoin="round" />
+          <rect x="90" y="81" width="10" height="5" rx="2" fill="#181512" />
+          <path d="M56 70l10-27 14 4-6 24z" fill={LEVAI.blueDark} />
+          <path d="M61 60l15 4" stroke={LEVAI.green} strokeWidth="2.5" strokeLinecap="round" />
+          <path d="M75 48l21 8 14-3" fill="none" stroke={LEVAI.blueDark} strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" />
+          <circle cx="110" cy="53" r="3" fill="#181512" />
+          <circle cx="74" cy="34" r="10" fill={LEVAI.blue} />
+          <path d="M66 30a10 10 0 0 1 13-6" fill="none" stroke={LEVAI.green} strokeWidth="2.5" strokeLinecap="round" />
+          <path d="M76 30h8a2 2 0 0 1 2 2v5H76z" fill="#0B1A33" />
+        </g>
       </g>
-      <path className="ts-road" d="M0 108h160" stroke="#E3BF7C" strokeWidth="3" strokeDasharray="14 12" />
+      <path className="ts-road" d="M0 110h160" stroke="#E3BF7C" strokeWidth="3" strokeDasharray="14 12" />
     </svg>
   );
 }
